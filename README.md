@@ -1,7 +1,6 @@
+# Menu color editor
 <p align="center"><img src="logo.png" width="140" alt="Menu color editor logo"></p>
 
-# Menu color editor
-![Logo](logo.png)
 A faster **color channel menu** for the Geometry Dash level editor, made for [Geode](https://geode-sdk.org).
 
 > **Beta 1.0.0**: you may run into bugs.
